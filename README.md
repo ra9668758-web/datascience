@@ -7,3 +7,5 @@ Shape, size, dtype, ndim, etc.
 3. INITIALIZATION METHODS
 zeros, ones, arange, linspace, random
 
+4. INDEXING AND SLICE
+Indexing, slicing, and array operations
