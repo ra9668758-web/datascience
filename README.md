@@ -10,4 +10,7 @@ zeros, ones, arange, linspace, random
 4. **INDEXING AND SLICE**
 Indexing, slicing, and array operations
 
-5.**RESHAPE AND FLATERING**
+ 5.**RESHAPE AND FLATERING**
+
+ 6.**ARRAY STACKING AND SPLITTING**
+ 7.**MATHEMATICAL OPERATIONS**
