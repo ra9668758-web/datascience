@@ -15,3 +15,9 @@ Indexing, slicing, and array operations
  6.**ARRAY STACKING AND SPLITTING**
  
  7.**MATHEMATICAL OPERATIONS**
+
+- **8.MultiArray**  
+  Explains multi-dimensional arrays and operations on them.
+
+- **9.Array Comparison**
+  Covers comparison operators, conditional checks, and boolean arrays
