@@ -21,3 +21,7 @@ Indexing, slicing, and array operations
 
 - **9.Array Comparison**
   Covers comparison operators, conditional checks, and boolean arrays
+
+8. **10.BROADCASTING.**
+   - NumPy broadcasting rules
+   - Operations on different-shaped arrays
