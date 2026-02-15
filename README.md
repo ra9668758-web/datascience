@@ -25,3 +25,7 @@ Indexing, slicing, and array operations
 8. **10.BROADCASTING.**
    - NumPy broadcasting rules
    - Operations on different-shaped arrays
+9. **11.HANDLING ISNA INF**
+   - Handling NaN and Inf values
+   - isnan(), isinf()
+   - Cleaning data
