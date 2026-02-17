@@ -29,3 +29,8 @@ Indexing, slicing, and array operations
    - Handling NaN and Inf values
    - isnan(), isinf()
    - Cleaning data
+  
+ 1.**SAVE AND LOAD**` -
+         Saving and loading NumPy arrays using `.npy`, `.npz`, and text
+
+    
