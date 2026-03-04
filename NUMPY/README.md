@@ -31,6 +31,6 @@ Indexing, slicing, and array operations
    - Cleaning data
   
  1.**SAVE AND LOAD**` -
-         Saving and loading NumPy arrays using `.npy`, `.npz`, and text
+         Saving and loading NumPy arrays using `.npy`, `.npz`, and text.
 
     
